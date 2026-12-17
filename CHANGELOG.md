@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.2] - 2026-12-17
+
+- Drafts are kept when creating a key or redrawing the page
+- Demo actions are labelled honestly
+- Link filter covers more domains; hidden likes apply to post pages
+- Hosting files and favicon added
+
 ## [0.0.1] - 2026-12-16
 
 First public prototype.

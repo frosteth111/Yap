@@ -42,6 +42,15 @@ A workflow is included at `.github/workflows/pages.yml`.
 2. In the repo go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. The site goes live at `https://<your-username>.github.io/yap/`.
 
+## Other hosts
+
+No build step. Use HTTPS, which keys require.
+
+- **Netlify:** drag the folder onto app.netlify.com/drop
+- **Cloudflare Pages:** upload the folder, leave the build command empty
+- **Vercel:** import the repo with framework "Other"
+- **cPanel or any web server:** upload `index.html` to the web root
+
 ## Privacy notes
 
 - The private key lives only in the browser tab's memory and is never stored. Export a backup to reuse it.
